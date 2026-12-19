@@ -1,0 +1,66 @@
+{
+  "site": {
+    "name": "泡影",
+    "owner_name": "泡掌",
+    "slogan": "如梦幻泡影 · AI 智能视频包装工作台",
+    "default_theme": "dark"
+  },
+  "storage": {
+    "data_dir": "~/.paoying/data",
+    "sqlite_journal_mode": "WAL",
+    "proxy_max_gb": 50.0
+  },
+  "paths": {
+    "active_root_mode": "mac",
+    "mounts": []
+  },
+  "ai": {
+    "mode": "gemini",
+    "auto_fallback_model": true,
+    "gemini": {
+      "api_key": "",
+      "model": "gemini-3.5-flash-lite",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "use_batch_api": false
+    },
+    "openai_compat": {
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "api_key": "",
+      "model": "qwen-vl-plus"
+    }
+  },
+  "asr": {
+    "enabled": true,
+    "engine": "auto",
+    "model_size": "large-v3",
+    "head_seconds": 30,
+    "tail_seconds": 30
+  },
+  "audio_plugin": {
+    "enabled": true,
+    "default_scope": "all",
+    "multi_channel_enabled": false,
+    "local_root": "",
+    "ai_mode": "global",
+    "custom_ai": {
+      "provider": "gemini",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "api_key": "",
+      "model": "gemini-3.5-flash-lite"
+    },
+    "music_model_clip": "lyria-3-clip-preview",
+    "music_model_full": "lyria-3.5",
+    "freesound_api_key": "",
+    "jamendo_client_id": ""
+  },
+  "packaging_plugin": {
+    "enabled": true,
+    "auto_cache_cleanup_hours": 12,
+    "max_cache_mb": 400
+  },
+  "kongying": {
+    "auto_detect": true,
+    "endpoint_url": "",
+    "local_data_dir": "~/.cosmos-mediavault/data"
+  }
+}

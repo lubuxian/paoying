@@ -1,0 +1,20 @@
+# Build outputs & installers
+dist/
+*.dmg
+macos/paoying_snap
+
+# Local handoff & private branding sources
+AGENT_HANDOFF.md
+AGENTS.md
+vi/
+config.json
+
+# Python / Node caches & environments
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+
+# macOS metadata
+.DS_Store
+._*
